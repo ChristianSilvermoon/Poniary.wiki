@@ -2,11 +2,15 @@
 
 ## Version List
 
-Version | Description |
-| --- | --- |
-| 18.2.2 | The first save format used after initial development was completed |
+Version | Name | Description |
+| --- | --- | --- |
+| TBA | Ponies & Palaces | Save version for the Ponies & Palaces Update |
+| [18.2.2](https://github.com/ChristianSilvermoon/Poniary/wiki/PoniarySave.json-%E2%80%94-Version-History#1822---version-1) | Original | The first save format used after initial development was completed |
 
-## 18.2.2 - Version 1
+## TBA - Ponies & Palaces
+More info will be present later once the version is finalized.
+
+## 18.2.2 - Original
 The final save format after initial testing and development was finished
 
 This version looked like
