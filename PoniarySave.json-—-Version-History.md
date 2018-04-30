@@ -5,10 +5,25 @@
 Version | Name | Description |
 | --- | --- | --- |
 | TBA | Ponies & Palaces | Save version for the Ponies & Palaces Update |
+| 18.4.27 | Ponies & Palaces WIP | Save version for the WIP Ponies & Palaces Update |
 | [18.2.2](https://github.com/ChristianSilvermoon/Poniary/wiki/PoniarySave.json-%E2%80%94-Version-History#1822---version-1) | Original | The first save format used after initial development was completed |
 
 ## TBA - Ponies & Palaces
 More info will be present later once the version is finalized.
+
+## 18.4.27 - Ponies & Palaces WIP
+The save format for the work in progress version of the Ponies & Palaces Update
+
+Only adds one change, a "Pretty" Sub-property to "MetaInf" (`MetaInf.pretty`).
+This property is a true/false value that determines whether JSON files should be pretty printed when saved.
+
+```json
+{
+    "MetaInf": {
+        "pretty": false
+    }
+}
+```
 
 ## 18.2.2 - Original
 The final save format after initial testing and development was finished
