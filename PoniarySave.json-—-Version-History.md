@@ -6,7 +6,7 @@ Version | Name | Description |
 | --- | --- | --- |
 | TBA | Ponies & Palaces | Save version for the Ponies & Palaces Update |
 | [18.4.27](https://github.com/ChristianSilvermoon/Poniary/wiki/PoniarySave.json-%E2%80%94-Version-History#18427---ponies--palaces-wip) | Ponies & Palaces WIP | Save version for the WIP Ponies & Palaces Update |
-| [18.2.2](https://github.com/ChristianSilvermoon/Poniary/wiki/PoniarySave.json-%E2%80%94-Version-History#1822---version-1) | Original | The first save format used after initial development was completed |
+| [18.2.2](https://github.com/ChristianSilvermoon/Poniary/wiki/PoniarySave.json-%E2%80%94-Version-History#1822---original) | Original | The first save format used after initial development was completed |
 
 ## TBA - Ponies & Palaces
 More info will be present later once the version is finalized.
